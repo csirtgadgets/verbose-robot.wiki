@@ -1,8 +1,6 @@
 # Chapter 1 - Introduction
 
 1. [What is the Collective Intelligence Framework (CIF)?](https://github.com/csirtgadgets/verbose-robot/wiki/Introduction)
-1. [The CIF community](https://github.com/csirtgadgets/verbose-robot/wiki/CIF-Community)
-1. [Who supports CIF?](https://github.com/csirtgadgets/verbose-robot/wiki/Who-supports-CIF%3F)
 1. [Frequently asked questions](https://github.com/csirtgadgets/verbose-robot/wiki/FAQ)
 
 # Chapter 2 - Getting Started
@@ -12,6 +10,7 @@
 1. [Exploring Tokens](https://github.com/csirtgadgets/verbose-robot/wiki/Tokens)
 1. [Exploring Tags](https://github.com/csirtgadgets/verbose-robot/wiki/Tags)
 1. [Exploring Confidence](https://github.com/csirtgadgets/verbose-robot/wiki/Where-do-I-start-Confidence)
+1. [Exploring Probability](https://github.com/csirtgadgets/verbose-robot/wiki/Where-do-I-start-Probability)
 1. [Exploring Timestamps](https://github.com/csirtgadgets/verbose-robot/wiki/Timestamp)
 1. [Exploring Whitelisting](https://github.com/csirtgadgets/verbose-robot/wiki/Whitelist)
 
