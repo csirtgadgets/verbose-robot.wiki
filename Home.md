@@ -11,7 +11,7 @@ This will help you get CIFv4 up and running using the latest stable [release](ht
  * [Advanced Help](https://csirtg.io/support)
 
 # Before You Dive Straight In
- * [Help Support the Project, Take out a small subscription!](https://csirtg.io/support)
+ * [Getting value From CIF? Support the Project, Take out a small subscription!](https://csirtg.io/support)
  * Check out the [Where do I start?](Where-do-I-start) Page
  * Glance over [The CIFv4 Book](The-CIFv4-Book)
 
