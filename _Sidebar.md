@@ -9,7 +9,7 @@
   * [WDIS Confidence?](Where-do-I-start-Confidence)
   * [WDIS Probability?](Where-do-I-start-Probability)
 * [Development Guide](Development-Guide)
-  * [Python SDK](https://github.com/csirtgadgets/bearded-avenger-sdk-py/wiki)
+  * [Python SDK](https://github.com/csirtgadgets/verbose-robot-sdk-py/wiki)
   * [REST API](REST-API)
 * [What Changed?](What's-Changed)
 * [Getting Involved](Getting-Involved)
