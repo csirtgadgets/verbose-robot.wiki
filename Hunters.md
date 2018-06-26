@@ -18,46 +18,38 @@ and drop them into the cif.hunter namespace, when you restart cif-router it will
 This is an example of taking URLs and converting them to FQDNs
 
 ```python
-from cifsdk.constants import PYVERSION
-import logging
+import logging, arrow
 from csirtg_indicator import Indicator, resolve_itype
-from csirtg_indicator.exceptions import InvalidIndicator
-import json
-import arrow
-
-if PYVERSION > 2:
-    from urllib.parse import urlparse
-else:
-    from urlparse import urlparse
+from urllib.parse import urlparse
 
 
-class Url(object):
+logger = logging.getLogger('cif_hunter')
 
-    def __init__(self):
-        self.logger = logging.getLogger(__name__)
-        self.is_advanced = False
 
-    def process(self, i, router):
-        if i.itype == 'url':
-            u = urlparse(i.indicator)
-            if u.hostname:
-                try:
-                    resolve_itype(u.hostname)
-                except InvalidIndicator as e:
-                    self.logger.error(u.hostname)
-                    self.logger.error(e)
-                else:
-                    fqdn = Indicator(**i.__dict__())
-                    fqdn.lasttime = arrow.utcnow()
-                    fqdn.indicator = u.hostname
-                    fqdn.itype = 'fqdn'
-                    fqdn.confidence = (int(fqdn.confidence) / 2)
-                    fqdn.rdata = i.indicator
+def process(i):
+    if i.itype != 'url':
+        return
 
-                    self.logger.debug('sending to router: {}'.format(fqdn))
-                    router.indicators_create(fqdn)
+    u = urlparse(i.indicator)
+    if not u.hostname:
+        return
 
-Plugin = Url
+    try:
+        resolve_itype(u.hostname)
+    except TypeError as e:
+        logger.error(u.hostname)
+        logger.error(e)
+        return
+
+    fqdn = Indicator(**i.__dict__())
+    fqdn.lasttime = arrow.utcnow()
+    fqdn.indicator = u.hostname
+    fqdn.itype = 'fqdn'
+    fqdn.confidence = 2
+    fqdn.rdata = i.indicator
+    fqdn.probability = 0
+
+    return fqdn
 ```
 
 # Example
@@ -65,54 +57,56 @@ Plugin = Url
 This example takes FQDNs and hunts down their nameserver.
 
 ```python
-import logging
-from csirtg_indicator import resolve_itype
-from csirtg_indicator.exceptions import InvalidIndicator
-from cif.utils import resolve_ns
-from csirtg_indicator import Indicator
 from dns.resolver import Timeout
 import arrow
 
+from csirtg_indicator import resolve_itype
+from cifsdk.utils.network import resolve_ns
+from csirtg_indicator import Indicator
+import os
+ENABLED = os.getenv('CIF_HUNTER_ADVANCED', False)
 
-class FqdnNs(object):
 
-    def __init__(self):
-        self.logger = logging.getLogger(__name__)
-        self.is_advanced = True
+def process(i):
+    return
+    if not ENABLED:
+        return
 
-    def process(self, i, router):
-        if i.itype != 'fqdn':
+    if i.itype != 'fqdn':
+        return
+
+    if 'search' in i.tags:
+        return
+
+    try:
+        r = resolve_ns(i.indicator)
+        if not r:
             return
+    except Timeout:
+        return
 
-        if 'search' in i.tags:
-            return
+    rv = []
+
+    for rr in r:
+        if str(rr).rstrip('.') in ["", 'localhost']:
+            continue
+
+        ip = Indicator(**i.__dict__())
+        ip.probability = 0
+        ip.indicator = str(rr)
+        ip.lasttime = arrow.utcnow()
 
         try:
-            r = resolve_ns(i.indicator)
-        except Timeout:
-            self.logger.info('timeout trying to resolve: {}'.format(i.indicator))
-            return
+            resolve_itype(ip.indicator)
+        except:
+            continue
 
-        for rr in r:
-            if str(rr).rstrip('.') in ["", 'localhost']:
-                continue
+        ip.itype = 'ipv4'
+        ip.rdata = i.indicator
+        ip.confidence = 0
+        rv.append(ip)
 
-            ip = Indicator(**i.__dict__())
-            ip.indicator = str(rr)
-            ip.lasttime = arrow.utcnow()
-
-            try:
-                resolve_itype(ip.indicator)
-            except InvalidIndicator as e:
-                self.logger.error(ip)
-                self.logger.error(e)
-            else:
-                ip.itype = 'ipv4'
-                ip.rdata = i.indicator
-                ip.confidence = (ip.confidence - 4) if ip.confidence >= 4 else 0
-                router.indicators_create(ip)
-
-Plugin = FqdnNs
+    return rv
 ```
 
 ref:
