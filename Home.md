@@ -1,3 +1,8 @@
+# Supporting the Project
+Getting value from the project? Is it saving you time and money? Take out a small subscription to keep it going!
+
+[![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_subscribeCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=DHC7MCB94KCGQ)
+
 # Getting Started
 
 This will help you get CIFv4 up and running using the latest stable [release](https://github.com/csirtgadgets/verbose-robots/releases) using a combination of bash and ansible. 
@@ -11,7 +16,6 @@ This will help you get CIFv4 up and running using the latest stable [release](ht
  * [Advanced Help](https://csirtg.io/support)
 
 # Before You Dive Straight In
- * [Getting value From CIF? Support the Project, Take out a small subscription!](https://csirtg.io/support)
  * Check out the [Where do I start?](Where-do-I-start) Page
  * Glance over [The CIFv4 Book](The-CIFv4-Book)
 
