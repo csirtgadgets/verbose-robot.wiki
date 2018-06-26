@@ -25,10 +25,6 @@ $ docker exec -it verbose-robot /bin/bash
 $ cif -d -p
 ```
 
-Need more help? Check out the [FAQ](FAQ) Page.
-
-5. Now on to [Where do I start?](Where-do-I-start)
-
 # Architecture
 ```
                                                               cif-gatherer
