@@ -1,6 +1,15 @@
 # Supporting the Project
 Getting value from the project? Is it saving you time and money? Take out a small subscription to keep it going!
 
+Using CIF could help you detect/mitigate 100 infections a year. If the average cost of a cleanup is $1000 (time, resources, sensitive data), that's a savings of $100,000 a annually.
+
+* $99/month subscription results in an **8,999%** annual ROI
+* $9/month subscription results in a **90,000%** annual ROI
+
+In larger networks, the number of infections is usually much larger and the average cleanup costs much higher. As they grow, so does the rate of return.. exponentially. By using CIF to help mitigate threats on your network, you can re-allocate time and resources to more advanced threats, projects... fun.
+
+Let us help you mitigate threats on your network-
+
 [![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_subscribeCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=DHC7MCB94KCGQ)
 
 # Getting Started
