@@ -1,1 +1,1 @@
-[Support the Project](https://csirtg.io/support)
+[Support the Project!](https://csirtg.io/support)
