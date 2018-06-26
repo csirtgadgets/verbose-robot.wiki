@@ -7,6 +7,7 @@
   * [WDIS Feeds?](Where-do-I-start-Feeds)
   * [WDIS Integrations?](Where-do-I-start-with-Integrations)
   * [WDIS Confidence?](Where-do-I-start-Confidence)
+  * [WDIS Probability?](Where-do-I-start-Probability)
 * [Development Guide](Development-Guide)
   * [Python SDK](https://github.com/csirtgadgets/bearded-avenger-sdk-py/wiki)
   * [REST API](REST-API)
