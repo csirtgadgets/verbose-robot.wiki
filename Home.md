@@ -10,7 +10,7 @@ In larger networks, the number of infections is usually much larger and the aver
 
 Let us help you mitigate threats on your network- You spend more on coffee and interns.
 
-[![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_subscribeCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=DHC7MCB94KCGQ)
+[![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_subscribeCC_LG.gif)](https://csirtg.io/support)
 
 # Getting Started
 
