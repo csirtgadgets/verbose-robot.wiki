@@ -2,6 +2,7 @@
 * [I ran the easybutton, but the install failed?](#install-failed)
 * [Something odd is happening, what logs do i check?](#searching-logs)
 * [Is 'Ubuntu LTS Desktop' supported?](#ubuntu-lts-desktop)
+* [Why isn't my PROXY config working?(#proxies)
 * [Why aren't queries working?](#query-failed)
 * [How do I customize the install to my own deployment?](#ansible-site)
 * [What is a Hunter | Gatherer?](#what-is-a-hunter)
@@ -36,6 +37,19 @@ if what you're looking for doesn't appear in the FAQ, here's what info we'll pro
 * Are you testing with the SQLite install?
 * did you check the logs? (`journalctl -u cif-* -n 2000`)
 * *before you log an issue*, make sure to include a snippet of your easybutton run and your logs to help scope what went wrong and where..
+
+# Proxies
+## Proxies
+Everything under the hood uses the [Python Requests](http://docs.python-requests.org/en/master/user/advanced/#proxies). This means you need to set the correct environmental var's for both `csirtg-fm` and the `cif` command to pick up your proxy. In the case of `csirtg-fm` it means adjusting the /etc/fm.env so the `csirtg-fm` service picks up these variables.
+
+```
+CIF_LOGLEVEL=INFO
+...
+
+HTTPS_PROXY=localhost:8443
+```
+
+Be sure to execute a `systemctrl daemon-reload && systemctrl restart csirtg-fm` so the values are picked up correctly.
 
 ## Query Failed
 After running the easy-button, if the queries are failing, make sure you're logged in as the `cif` user, not root or your normal user. The easybutton installs `~/.cif.yml` to `/home/cif/.cif.yml` which contains the necessarily tokens for accessing your CIF instance.
