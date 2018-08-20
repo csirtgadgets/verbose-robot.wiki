@@ -38,7 +38,6 @@ if what you're looking for doesn't appear in the FAQ, here's what info we'll pro
 * did you check the logs? (`journalctl -u cif-* -n 2000`)
 * *before you log an issue*, make sure to include a snippet of your easybutton run and your logs to help scope what went wrong and where..
 
-# Proxies
 ## Proxies
 Everything under the hood uses the [Python Requests](http://docs.python-requests.org/en/master/user/advanced/#proxies). This means you need to set the correct environmental var's for both `csirtg-fm` and the `cif` command to pick up your proxy. In the case of `csirtg-fm` it means adjusting the /etc/fm.env so the `csirtg-fm` service picks up these variables.
 
