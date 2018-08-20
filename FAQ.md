@@ -2,7 +2,7 @@
 * [I ran the easybutton, but the install failed?](#install-failed)
 * [Something odd is happening, what logs do i check?](#searching-logs)
 * [Is 'Ubuntu LTS Desktop' supported?](#ubuntu-lts-desktop)
-* [Why isn't my PROXY config working?(#proxies)
+* [Why isn't my PROXY config working?](#proxies)
 * [Why aren't queries working?](#query-failed)
 * [How do I customize the install to my own deployment?](#ansible-site)
 * [What is a Hunter | Gatherer?](#what-is-a-hunter)
