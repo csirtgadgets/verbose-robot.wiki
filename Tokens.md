@@ -1,9 +1,9 @@
 Tokens are used for authorization. Tokens are managed by the ```cif-tokens``` tool. 
 
 ## Existing Tokens
-When you run your cif instance for the first time, it will auto-generate an `admin` and `smrt` token for you. You can find these in `~/.cif.yml` and `/etc/cif/smrt.yml`.
+When you run your cif instance for the first time, it will auto-generate an `admin` and `smrt` token for you.
 
-Check to make sure either `CIF_TOKEN` is set in your environment (`env | grep CIF`), or your `~/.cif.yml` file has a token in it `token: 1234...`. If you don't have either of these, locate the `/var/lib/cif/cif.sqlite` database and do a `select * from tokens;` to see what tokens were already generated for you.
+Check to make sure either `CIF_TOKEN` is set in your environment (`env | grep CIF`), or your `~/cif.yml` file has a token in it `token: 1234...`. If you don't have either of these, locate the `/var/lib/cif/cifv4.db` database and do a `select * from tokens;` to see what tokens were already generated for you.
 
 ### List tokens
 
