@@ -21,13 +21,12 @@
 * [Why am I getting an 'Unauthorized' when trying to ping CIF?](#unauthorized)
 
 ## Asking for help
-if what you're looking for doesn't appear in the FAQ, here's what info we'll probably need when you [log an issue](https://github.com/csirtgadgets/bearded-avenger/issues/new) (**be sure to fill out the issue template completely with logs, etc**) or [ask the list](https://groups.google.com/forum/?fromgroups#!forum/ci-framework), be sure to post the relevant information:
+Getting value from the project? Support it!
+
+[![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_subscribeCC_LG.gif)](https://csirtg.io/support)
 
  * [SEARCH THE MAILING LIST](https://groups.google.com/forum/?fromgroups#!forum/ci-framework), there's a lot of good info in there.
- * steps to reproduce the problem
- * release version of your OS, and of CIF
- * your *obfuscated* config
- * recent logs as a result of the problem
+ * [log an issue](https://github.com/csirtgadgets/bearded-avenger/issues/new) -- be prepared to submit a pull request too if you don't have a [support subscription..](https://csirtg.io/support)
  * use something like [Github Gists](https://gist.github.com/) to paste the relevant information
  * *BE SURE TO OBFUSCATE SENSITIVE DATA*
 
