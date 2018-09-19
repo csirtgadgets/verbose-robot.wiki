@@ -8,7 +8,7 @@ Using CIF could help you detect/mitigate 100 infections a year. If the average c
 
 In larger networks, the number of infections is usually much larger and the average cleanup costs much higher. As they grow, so does the rate of return.. exponentially. By using CIF to help mitigate threats on your network, you can re-allocate time and resources to more advanced threats, projects... fun.
 
-Let us help you mitigate threats on your network- You spend more on coffee and interns.
+Let us [help you mitigate threats on your network](https://csirtgadgets.com/commits/2018/9/7/5-reasons-you-should-pay-for-your-free-soc-tools)- You spend more on coffee and interns.
 
 [![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_subscribeCC_LG.gif)](https://csirtg.io/support)
 
