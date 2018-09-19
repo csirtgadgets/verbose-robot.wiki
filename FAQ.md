@@ -1,6 +1,8 @@
 * [Asking for help](#asking-for-help)
 * [I ran the easybutton, but the install failed?](#install-failed)
 * [Something odd is happening, what logs do i check?](#searching-logs)
+* [Server Busy](#server-busy)
+* [Router Dies](#router-dies)
 * [Is 'Ubuntu LTS Desktop' supported?](#ubuntu-lts-desktop)
 * [Why isn't my PROXY config working?](#proxies)
 * [Why aren't queries working?](#query-failed)
@@ -76,6 +78,14 @@ $ cif --itype ipv4 --tags scanner --confidence 2
     $ sudo systemctrl restart cif-httpd
     $ sudo journalctl -fu cif-* -n 2000
     ```  
+## Router Dies
+1. Did you enable debugging and [check the logs](#searching-logs)?
+1. Did you try adding more memory (eg: try 16+GB) to see if the problem clears up?
+1. Did you try a cron that restarts `cif-router` and `cif-httpd` every week (sometimes this clears up possible memory leaks on smaller systems).
+1. Are you using SQLite and need to switch to ElasticSearch?
+
+## Server Busy
+1. See [Router Dies](#router-dies) above.
 
 ## Ansible Site
 Ansible is your friend- the easybutton is just an example of how to build an all-in-one demo box. Production environments require a bit more TLC. Check out:
