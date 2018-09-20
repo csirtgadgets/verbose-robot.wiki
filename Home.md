@@ -20,7 +20,6 @@ This will help you get CIFv4 up and running using the latest stable [release](ht
 
  * [FAQ](FAQ) <--- **Need Help? Read this first!**
  * [Known Issues](https://github.com/csirtgadgets/verbose-robot/issues?labels=bug&state=open)  ... then check this.
- * [Mailing List](https://groups.google.com/forum/#!forum/ci-framework)  .. then email the list.
  * [Contributions](https://github.com/csirtgadgets/verbose-robot/issues/new)  ... then send a pull-request :)
  * [Advanced Help](https://csirtg.io/support)
 
