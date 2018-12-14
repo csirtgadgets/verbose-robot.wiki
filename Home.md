@@ -1,16 +1,11 @@
 # Supporting the Project
-Getting value from the project? Is it saving you time and money? Did you **LEARN** something useful at your job? For less than you're weekly coffee bill, it's an investment in you and your career!
+Getting value from the project? Did you learn something new?
 
-Using CIF could help you detect/mitigate 100 infections a year. If the average cost of a cleanup is $1,000 (time, resources, sensitive data), that's a savings of $100,000 a annually.
-
-* **$99/month** subscription results in an **8,999%** annual return on your investment
-* **$9/month** subscription results in a **90,000%** annual return on your investment
+[![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=YZPQXDLNYZZ3W)
 
 In larger networks, the number of infections is usually much larger and the average cleanup costs much higher. As they grow, so does the rate of return.. exponentially. By using CIF to help mitigate threats on your network, you can re-allocate time and resources to more advanced threats, projects... fun.
 
 Let us [help you mitigate threats on your network](https://csirtgadgets.com/commits/2018/9/7/5-reasons-you-should-pay-for-your-free-soc-tools)- You spend more on coffee and interns.
-
-[![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_subscribeCC_LG.gif)](https://csirtg.io/support)
 
 # Getting Started
 
