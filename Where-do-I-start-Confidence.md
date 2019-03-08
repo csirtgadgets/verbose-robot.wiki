@@ -6,12 +6,12 @@ Confidence details the degree of certainty of a given observation. For instance:
 * *I am 90% confident that partner-1's observation that `http://example.com/1.html` on `2015-03-20T00:01:01Z` was being used as a phishing url*
 * *I am 100% confident that tinyurl.com was observed in a piece of unsolicited commercial email (eg: spam).*
 
-One of the primary use cases for confidence is in the generation of threat intelligence feeds. For example, You may want to generate a de-duplicated feed of indicators seen within the last seven days with a confidence of 8.5 or higher to be used in a network sensor. While judging confidence may be subjective; there's one simple pattern that can narrow down the answer rather quickly:
+One of the primary use cases for confidence is in the generation of threat intelligence feeds. For example, You may want to generate a de-duplicated feed of indicators seen within the last seven days with a confidence of 3.5 or higher to be used in a network sensor. While judging confidence may be subjective; there's one simple pattern that can narrow down the answer rather quickly:
 
 1. **would you trust the data author with root access on your firewall to block something? if no, it's not a 3 or higher.**
 2. **is there a better than 50/50 chance (a coin flip) that there's something suspect about the data? if yes. it's a 2 or higher. if no, it's less than a 1 and almost does not matter.**
 
-From there, you can very easily get to a 3 or 4 depending on your risk tolerance. With the [WDIS Feeds](Where-do-I-start-with-Feeds) concept, whitelists are used to help further reduce the risk of blocking something like google.com. With that, generally a 7 or 8 is OK as long as the feeds are extremely specific about the risk (eg: ipv4|ipv6 addresses have a portlist, protocol and timestamp associated with them).
+From there, you can very easily get to a 3 or 4 depending on your risk tolerance. With the [WDIS Feeds](Where-do-I-start-with-Feeds) concept, whitelists are used to help further reduce the risk of blocking something like google.com. With that, generally a 3 or 4 is OK as long as the feeds are extremely specific about the risk (eg: ipv4|ipv6 addresses have a port-list, protocol and timestamp associated with them).
 
 # General Scale and Other Rules of Thumb
 
