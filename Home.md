@@ -32,6 +32,16 @@ $ docker exec -it verbose-robot /bin/bash
 $ cif -d -p
 ```
 
+# The CIFv4 Playbook
+For a more complete guide in building your own CIFv4 instance, checkout the [CIFv4 Ansible Playbook](https://github.com/csirtgadgets/verbose-robot-ansible). Fork it and adapt it for your own operational environment!
+
+PULL REQUESTS WELCOME!
+
+# Elasticsearch
+**TESTING ONLY**
+
+https://github.com/csirtgadgets/verbose-robot-elasticsearch
+
 # Architecture
 ```
                                                               cif-gatherer
