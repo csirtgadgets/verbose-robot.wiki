@@ -4,6 +4,7 @@
 There's a bug in the Swagger doc (see below) that doesn't represent the Authorization header required to make a request. MAKE SURE YOU SET THIS HEADER.
 ```bash
 $ curl -H "Authorization:1234" -XGET http://localhost:5000/ping/
+{"status":"success","data":1556461513.2444939613}
 ```
 
 ## OpenAPI (AKA: Swagger)
