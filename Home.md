@@ -33,6 +33,11 @@ $ docker exec -it verbose-robot /bin/bash
 $ cif -d -p
 ```
 
+# Old School
+The old-school easy-button is somewhat un-supported. If you want to build your own box, checkout `helpers/easybutton.sh` as well as the `Vagrantfile` for ideas. You should be using this to **BUILD YOUR OWN DEPLOYMENTKIT**
+
+**It's really really really hard to try and support all the various install methods. Since CIF is free- you should treat this as a learning experience and find ways to contribute back.**
+
 # The CIFv4 Playbook
 For a more complete guide in building your own CIFv4 instance, checkout the [CIFv4 Ansible Playbook](https://github.com/csirtgadgets/verbose-robot-ansible). Fork it and adapt it for your own operational environment!
 
