@@ -11,18 +11,17 @@ You probably spend more on coffee and interns.
 
 # Getting Started
 
-This will help you get CIFv4 up and running using the latest stable [release](https://github.com/csirtgadgets/verbose-robots/releases) using a combination of bash and ansible. 
+This will help you get CIFv4 up and running using the latest stable [release](https://github.com/csirtgadgets/verbose-robots/releases) using a combination of bash and Ansible. 
+
+* Check out the [Where do I start?](Where-do-I-start) Page
+ * Glance over [The CIFv4 Book](The-CIFv4-Book)
 
 [Ubuntu 16 LTS](Ubuntu16LTS) is the operating system in which CIFv4 is developed against and is the most commonly used. If you run into a problem, be sure to first checkout:
 
- * [FAQ](FAQ) <--- **Need Help? Read this first!**
- * [Known Issues](https://github.com/csirtgadgets/verbose-robot/issues?labels=bug&state=open)  ... then check this.
- * [Contributions](https://github.com/csirtgadgets/verbose-robot/issues/new)  ... then send a pull-request :)
- * [Advanced Help](https://csirtg.io/support)
-
-# Before You Dive Straight In
- * Check out the [Where do I start?](Where-do-I-start) Page
- * Glance over [The CIFv4 Book](The-CIFv4-Book)
+ 1. [FAQ](FAQ) <--- **Need Help? Read this first!**
+ 1. [Known Issues](https://github.com/csirtgadgets/verbose-robot/issues?labels=bug&state=open)  ... then check this.
+ 1. [Contributions](https://github.com/csirtgadgets/verbose-robot/issues/new)  ... then send a pull-request :)
+ 1. [Advanced Help](https://csirtg.io/support)
 
 # Docker
 
