@@ -5,7 +5,9 @@ Getting value from the project? Did you learn something new?
 
 In larger networks, the number of infections is usually much larger and the average cleanup costs much higher. As they grow, so does the rate of return.. exponentially. By using CIF to help mitigate threats on your network, you can re-allocate time and resources to more advanced threats, projects... fun.
 
-Let us [help you mitigate threats on your network](https://csirtgadgets.com/commits/2018/9/7/5-reasons-you-should-pay-for-your-free-soc-tools)- You spend more on coffee and interns.
+Let us [help you mitigate threats on your network](https://csirtgadgets.com/commits/2018/9/7/5-reasons-you-should-pay-for-your-free-soc-tools).
+
+You probably spend more on coffee and interns.
 
 # Getting Started
 
