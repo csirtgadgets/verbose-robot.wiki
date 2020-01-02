@@ -33,7 +33,13 @@ This will help you get CIFv4 up and running using the latest stable [release](ht
 ```
 $ docker pull csirtgadgets/verbose-robot
 $ export CIF_TOKEN=`head -n 25000 /dev/urandom | openssl dgst -sha256`
-$ docker run -e CIF_TOKEN="${CIF_TOKEN}" -it -d -p 5000:5000 --name verbose-robot csirtgadgets/verbose-robot
+$ export MAXMIND_USER_ID=1234... # see MAXMIND note above.
+$ export MAXMIND_LICENSE_KEY=1234..
+$ docker run \
+  -e CIF_TOKEN="${CIF_TOKEN}" \
+  -e MAXMIND_USER_ID="${MAXMIND_USER_ID}" \
+  -e MAXMIND_LICENSE_KEY="${MAXMIND_LICENSE_KEY}" \
+  -it -p 5000:5000 -d --name verbose-robot csirtgadgets/verbose-robot:latest
 $ docker exec -it verbose-robot /bin/bash
 $ cif -d -p
 ```
