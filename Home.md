@@ -9,6 +9,11 @@ Let us [help you mitigate threats on your network](https://csirtgadgets.com/comm
 
 You probably spend more on coffee and interns.
 
+# GeoIP ISSUES
+**Maxmind has changed the way they distribute their geoip databases which requires you to create an account with them**. 
+
+See [this](https://github.com/csirtgadgets/verbose-robot/issues/87) for more information. Current work-around is to create your own GeoIP.conf file in the `docker/` directory and build the docker container locally yourself.
+
 # Getting Started
 
 This will help you get CIFv4 up and running using the latest stable [release](https://github.com/csirtgadgets/verbose-robots/releases) using a combination of bash and Ansible. 
