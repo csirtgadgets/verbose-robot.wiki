@@ -12,7 +12,9 @@ You probably spend more on coffee and interns.
 # GeoIP ISSUES
 **Maxmind has changed the way they distribute their geoip databases which requires you to create an account with them**. 
 
-See [this](https://github.com/csirtgadgets/verbose-robot/issues/87) for more information. Current work-around is to create your own GeoIP.conf file in the `docker/` directory and build the docker container locally yourself.
+See [this](https://github.com/csirtgadgets/verbose-robot/issues/87) for more information. Current work-around is to create your own GeoIP.conf file in the `docker/` directory and build the docker container locally yourself. Make sure you select **This key will be stored in an unhashed format**.
+
+![](https://user-images.githubusercontent.com/474878/71725730-f39a2800-2e02-11ea-9ae3-d8377381d58c.png)
 
 # Getting Started
 
